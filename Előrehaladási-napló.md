@@ -32,7 +32,9 @@
  * Egy lehetséges kiinduló projektváz kialakítása
 ## TAVASZI SZÜNET (1 hét off)
 ## 8. hét (április)
+ * ---
 ## 9. hét
+ * Socket váz elkezdése
 ## 10. hét
 ## 11. hét
 ## 12. hét (május)
